@@ -9,7 +9,7 @@ _Category `quicksettings:`_
 
 ## Buttons
 
-Available buttons: `network`, `bluetooth`, `notifications`, `weather`, `screenrecord`, `volume`, `microphone`
+Available buttons: `network`, `bluetooth`, `notifications`, `weather`, `screenrecord`, `volume`, `microphone`, `power`
 
 ## Sliders
 

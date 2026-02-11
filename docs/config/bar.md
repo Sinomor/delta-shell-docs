@@ -206,7 +206,7 @@ _Subcategory `bar:modules:`_
 | String      | Replacement                 |
 | ----------- | --------------------------- |
 | `{icon}`    | icon, setted by delta shell |
-| `{percent}` | colume in percentage        |
+| `{percent}` | volume in percentage        |
 
 ## Microphone
 
@@ -355,3 +355,23 @@ _Subcategory `bar:modules:`_
 | `{icon}`  | icon, setted by delta shell   |
 | `{usage}` | Amount of used memory in GiB. |
 | `{total}` | Amount of total memory in GiB |
+
+## Brightness
+
+_Subcategory `bar:modules:`_
+
+| Property          | Description                                                               | Type     | Default           |
+| ----------------- | ------------------------------------------------------------------------- | -------- | ----------------- |
+| `format`          | The format, how information should be displayed                           | `string` | `{icon}`          |
+| `on-click`        | Command to execute when clicked on the module                             | `string` |                   |
+| `on-click-right`  | Command to execute when you right clicked on the module                   | `string` |                   |
+| `on-click-middle` | Command to execute when you middle clicked on the module using mousewheel | `string` |                   |
+| `on-scroll-up`    | Command to execute when scrolling up on the module                        | `string` | `brightness-up`   |
+| `on-scroll-down`  | Command to execute when scrolling down on the module                      | `string` | `brightness-down` |
+
+### Format replacements:
+
+| String      | Replacement                 |
+| ----------- | --------------------------- |
+| `{icon}`    | icon, setted by delta shell |
+| `{percent}` | brightness in percentage    |
